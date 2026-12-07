@@ -1,8 +1,8 @@
 <h1 align="center">🖥️ macos-rufus — Rufus for Mac</h1>
 
-<p align="center">
+<!-- <p align="center">
   <a href="#-quick-start"><img src="assets/rufus-for-mac-bootable-usb-creator.jpg" width="820" alt="macos-rufus, the Rufus for Mac: create bootable Windows 11, Windows 10 and Linux USB drives on macOS"></a>
-</p>
+</p> -->
 
 <p align="center">
   <strong>The free, open-source Rufus alternative for macOS.</strong><br>
