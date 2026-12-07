@@ -1,6 +1,10 @@
 <h1 align="center">🖥️ macos-rufus — Rufus for Mac</h1>
 
 <p align="center">
+  <a href="#-quick-start"><img src="assets/rufus-for-mac-bootable-usb-creator.jpg" width="820" alt="macos-rufus, the Rufus for Mac: create bootable Windows 11, Windows 10 and Linux USB drives on macOS"></a>
+</p>
+
+<p align="center">
   <strong>The free, open-source Rufus alternative for macOS.</strong><br>
   Create bootable <strong>Windows 7 / 8.1 / 10 / 11</strong> and <strong>Linux</strong> (Ubuntu, Arch, Kali, Pop!_OS, Omarchy) USB drives directly from your Mac.<br>
   No VMs, no Boot Camp, no Windows PC needed. Terminal app <em>and</em> point-and-click GUI.
@@ -34,6 +38,15 @@
   <a href="#-support-the-project">Sponsor</a>
 </p>
 
+<p align="center">
+  <a href="https://star-history.com/#yaviral17/macos-rufus&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yaviral17/macos-rufus&type=Date&theme=dark">
+      <img width="600" alt="macos-rufus GitHub star history chart" src="https://api.star-history.com/svg?repos=yaviral17/macos-rufus&type=Date">
+    </picture>
+  </a>
+</p>
+
 > [!TIP]
 > ⭐ **If macos-rufus saved you a trip to a Windows PC, please [star the repo](https://github.com/yaviral17/macos-rufus/stargazers).** It's free, takes one click, and is the main way other Mac users find this tool.
 
@@ -42,6 +55,10 @@
 ## 📌 What Is This?
 
 **macos-rufus** is an open-source tool for macOS that turns a Windows ISO, a Linux ISO, or a raw `.img` disk image into a bootable USB drive. It's what [Rufus](https://rufus.ie) does on Windows, rebuilt for the Mac: it can **download the ISO for you**, handle the parts that make Windows USBs fail on macOS (the 4 GB `install.wim` limit and the legacy BIOS boot sector), and write Linux live USBs that boot on both UEFI and BIOS PCs.
+
+<p align="center">
+  <img src="assets/how-to-create-bootable-windows-linux-usb-on-mac.jpg" width="820" alt="How to create a bootable USB on Mac with macos-rufus: 1. pick or download a Windows or Linux ISO, 2. flash your USB, 3. boot any PC">
+</p>
 
 If you've ever searched for:
 
@@ -613,15 +630,6 @@ macos-rufus is built and maintained by one developer in their free time, and it'
 <p align="center">
   <a href="https://github.com/sponsors/yaviral17"><img alt="Sponsor yaviral17 on GitHub" src="https://img.shields.io/badge/Sponsor%20on%20GitHub-%E2%9D%A4-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
 </p>
-
-### ⭐ Star History
-
-<a href="https://star-history.com/#yaviral17/macos-rufus&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yaviral17/macos-rufus&type=Date&theme=dark">
-    <img alt="macos-rufus star history chart" src="https://api.star-history.com/svg?repos=yaviral17/macos-rufus&type=Date">
-  </picture>
-</a>
 
 ---
 
